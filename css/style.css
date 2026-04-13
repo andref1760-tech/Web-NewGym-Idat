@@ -1,0 +1,161 @@
+*{margin: 0; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+body{display: grid; background-image: url(../Multimedia/img/Gemini_Generated_Image_4qlqbs4qlqbs4qlq.png);}
+.body{overflow-y: auto}
+footer{overflow-y: auto}
+.header{display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: #0F0F0F;
+    width: 100%;height: 100px; 
+    top: 0;
+    position: sticky;
+    z-index: 1000;}
+.logo{padding: 5px 0 5px 10px;}
+.menu_cabecera{display: flex;
+    list-style: none; 
+    gap: 70px;
+    color: white;
+    padding: 0 100px 0 0;}
+.menu{text-transform: uppercase;cursor: pointer;text-decoration: none;}
+.menu:hover{color:gold}
+.text_menu:hover{color:gold}
+.tiene_submenu{position: relative;}
+.tiene_submenu:hover .submenu{display: block;}
+.submenu {display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;              /* Mueve el inicio al centro del texto padre */
+    transform: translateX(-50%); /* Lo recorre hacia la izquierda exactamente la mitad de su ancho */
+    background-color:rgba(15, 15, 15, 0.9);
+    list-style: none;
+    z-index: 1000;
+    min-height: 80px;
+    min-width: 1.80px;
+    padding: 10px 20px;
+    white-space: nowrap;         /*mantiene en una sola linea los subtextos*/
+    text-align:left;}
+.text_menu{cursor: pointer; color:white;text-decoration: none; 
+    padding: 8px 15px;  /*Nos permite brindar los espacios entre las palabras */
+    display: block;  /*Sin este atributo el padding no surtira efecto */}
+.d-block{border: 10px solid #070791; cursor: pointer;}
+.row1{background-image: url(../Multimedia/img/portada_Newgym1.png); padding: 120px 0px; display: flex;justify-content: center;}
+.marquee{font-size: 1.5rem;font-weight: bold;}
+.text_sede{text-decoration: none;min-height: 80px;
+    min-width: 180px;
+    padding: 10px 20px;color: white;}
+.dropdown-menu{background-color: grey;}
+.contenedor_sede1{display: flex; gap: 50px; justify-content: space-around; padding: 0 75px;}
+.sede_local{display: grid; border: 2px solid #070791;padding: 7px 20px;}
+.sede_local p {color: #070791; font-weight: bold; font-size: 1.4rem;}
+.contenedor_sedes{display: grid;gap: 60px;}
+.spacer{height: 5rem;}
+.img_sede{cursor: pointer;}
+.img_sede:hover{transform: scale(1.1); box-shadow: 0 10px 20px;}
+.encabezado-sede1{text-align: center;font-size: 2rem; padding: 30px 0;}
+.span-encabezado{color: blue;}
+.cuerpo{background-image: url(../Multimedia/img/);}
+.contenedor-nutri{display: flex;justify-content: space-around; align-items: center;}
+video , .img-nutri , .img-motiv{cursor: pointer;}
+.banner-nutri{position: relative;display: inline-block;}
+.banner-nutri img {display: block;width: 620px;height: 430px;}
+.btn-flotante{position: absolute;top:70%;left: 50%;transform: translate(-50px,-50px);}
+.img-nutri{transition: transform 0.3s ease; border-radius: 40px;}
+.img-nutri:hover{transform: scale(1.1); box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    z-index: 10;}
+.contenedor-nutri1{display: flex; flex-direction: column; gap: 10px; align-items: center;}
+.main-nutricion{background-image: url(../Multimedia/img/suplementacion.png);}
+.contenedor-main-nutri{display: flex;flex-direction: column; gap: 60px;}
+.contenedor-banner-nutri{ display: flex;justify-content: space-evenly; gap: 90px; margin: 30px 0;}
+.contenedor-mundo{display: flex;gap: 30px;}
+.info-mundo{padding: 0 50px;}
+.motivational{display: flex; align-items: center; gap: 30px;}
+.sect_mundo{display: grid;justify-items: center; gap:30px}
+.img-motiv{/* 1. Estado normal de la imagen (Crucial para que sea suave) */
+    /* Esta línea es la más importante. 
+       Dice: "Cualquier cambio de estilo (como el tamaño) debe tardar 0.3 segundos y ser suave". */
+    transition: transform 0.3s ease; 
+    
+    /* Asegúrate de que la imagen no tenga ya otros transforms molestos */
+    transform: scale(1); /* Tamaño original (100%) */
+    margin: 0px 50px;}
+/* 2. Estado cuando el mouse está encima */
+.img-motiv:hover {/* Aumenta el tamaño a 1.1 veces el original (un 10% más grande).Puedes probar con 1.05 (5%) si quieres algo más sutil. */
+    transform: scale(1.1); 
+    /* Opcional: Puedes añadir una sombra para darle más profundidad */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    z-index: 10; /* Asegura que la imagen crezca por encima de otros elementos si están muy juntos */}
+.text-nutri{color: gold; margin: 30px 0 20px 130px;}
+.bordes-contenedores{border: 4px solid white;}
+.contenedores-nutri{margin: 30px;}
+.planes{display: flex;}
+.encabezado-planes{text-align: center;}
+.encabezado-planes p {font-size: 1.1rem;}
+.card {background-color: #4e8edc;
+color: #ffffff;
+width: 380px;
+height: 100%;
+border-radius: 20px;
+padding: 40px 30px;
+margin: 40px 40px;
+position: relative;
+box-shadow: 0 10px 30px rgba(0,0,0,0.3);}
+.insignia {background-color: darkblue;
+color: #ffff;
+position: absolute;
+top: -15px;
+left: 30px;
+padding: 6px 15px;
+border-radius: 10px;
+font-size: 14px;}
+.titulo-plan {font-size: 28px;
+margin-bottom: 15px;
+color: #0505df;}
+.descripcion {font-size: 16px;
+line-height: 1.4;
+margin: 0 0 40px 0;
+color: #ffffff;}
+/* Sección de Precios */
+.precio-contenedor .etiqueta { font-size: 12px; display: block; }
+.precio-original { text-decoration: line-through; color: white; font-size: 18px;}
+.main-precio {font-size: 36px;
+font-weight: bold;
+margin: 5px 0;} 
+.descuento {color: gold;
+font-size: 18px;
+font-weight: normal;}
+.terms {font-size: 13px;
+margin-bottom: 25px;}
+/* Botón Amarillo */
+.button {background-color: rgb(227, 194, 5);
+border: none;
+width: 100%;
+padding: 15px;
+border-radius: 30px;
+font-size: 18px;
+font-weight: bold;
+cursor: pointer;
+margin-bottom: 30px;
+transition: transform 0.2s;}
+.button:hover{transform: scale(1.1); box-shadow: 0 10px 20px;}
+.beneficios {list-style: none;
+padding: 0;}
+.beneficios li {font-size: 14px;
+font-weight: bold;
+margin-bottom: 18px;
+position: relative;
+padding-left: 35px;
+line-height: 1.4;}
+.beneficios li::before {content: '✓';
+position: absolute;
+left: 0;
+top: 0;
+background-color: transparent;
+border: 2px solid #2ecc71;
+color: #2ecc71;
+width: 22px;
+height: 22px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 12px;}
